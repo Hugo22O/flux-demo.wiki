@@ -2,4 +2,4 @@ Welcome to the flux-demo wiki! Flux is a highly scalable open market protocol bu
 
 # Table of Contents
 - [Home](#Home)
-- [Table of Contents](#Table of Contents)
+- [Table of Contents](#Table-of-Contents)
