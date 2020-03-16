@@ -1,6 +1,6 @@
-**Welcome to the flux-demo wiki!**
+**Thank you for checking out our wiki!**
 
-Stay in touch: 
+Stay in touch with us: 
 <br>
 Our website: [flux.market](https://www.flux.market/)<br>
 Twitter:     [https://twitter.com/Flux_Market](https://twitter.com/Flux_Market)<br>
