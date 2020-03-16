@@ -13,10 +13,9 @@ Let's get you settled.
 ## Getting the flux-demo up and running locally. 
 
 1.  Download the [project directory](https://github.com/fluxprotocol/flux-demo.git) using `git clone https://github.com/fluxprotocol/flux-demo.git` or by clicking this link: https://github.com/fluxprotocol/flux-demo.git 
-2.  Execute `yarn start`, which runs the app in development mode on [http://localhost:3000](http://localhost:3000), open it in a browser to view it. 
+2.  Execute `yarn start`, which will run the app in development mode on [http://localhost:3000](http://localhost:3000), open it in a browser to view it. 
 3.  Congratulations! You now have a working copy of flux-demo running on your system! _Time to party_
   
-
 ## Available Scripts
 
 In the project directory, you can run the following scripts:
@@ -69,18 +68,6 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 
 
 ***
-
-
-## Endless loading screen
-
-If you are running this flux-demo locally and are getting an endless loading screen you will have to modify the authentication.js found under [../src/components/Auth/authentication.js](https://github.com/Hugo22O/flux-demo/blob/master/src/components/Auth/Authenticate.js) to make it look like this: 
-
-`Code here`
-
-Instead of 
-
-`code here`
-
 
 ## Learn More
 
