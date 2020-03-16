@@ -14,7 +14,8 @@ Let's get you settled.
 
 1.  Download the [project directory](https://github.com/fluxprotocol/flux-demo.git) using `git clone https://github.com/fluxprotocol/flux-demo.git` or by clicking this link: https://github.com/fluxprotocol/flux-demo.git 
 2.  Execute `yarn start`, which will run the app in development mode on [http://localhost:3000](http://localhost:3000), open it in a browser to view it. 
-3.  Congratulations! You now have a working copy of flux-demo running on your system! _Time to party_
+3.  The authentication.js has to be modified accordingly because the authentication won't succeed in development mode.
+4.  Congratulations! You now have a working copy of flux-demo running on your system! _Time to party_
   
 ## Available Scripts
 
