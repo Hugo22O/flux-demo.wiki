@@ -64,7 +64,7 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 
 ## Endless loading screen
 
-If you are running this flux-demo locally and are getting an endless loading screen you should modify the authentication.js found under [../src/components/Auth/authentication.js](https://github.com/Hugo22O/flux-demo/blob/master/src/components/Auth/Authenticate.js) to make it look like this: 
+If you are running this flux-demo locally and are getting an endless loading screen you will have to modify the authentication.js found under [../src/components/Auth/authentication.js](https://github.com/Hugo22O/flux-demo/blob/master/src/components/Auth/Authenticate.js) to make it look like this: 
 
 `Code here`
 
