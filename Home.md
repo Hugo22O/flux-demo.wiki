@@ -3,5 +3,5 @@ Welcome to the flux-demo wiki! Flux is a highly scalable open market protocol. R
 # Table of Contents
 - [Home](#Home)
 - [Table of Contents](#Table-of-Contents)
-- [Getting Started](//Getting-started)
-- [Missing something](Missing-something?)
+- [Getting Started](Getting-started)
+- [Missing something](Missing-something%3F)
