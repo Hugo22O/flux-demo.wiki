@@ -1,4 +1,4 @@
-Welcome to the flux-demo wiki! Flux is a highly scalable open market protocol build. Learn what Flux is all about in our Medium article: https://medium.com/@fluxmarket/flux-derivatives-on-startups-69fdc683cfe2
+Welcome to the flux-demo wiki! Flux is a highly scalable open market protocol build. Read our [Medium article](https://medium.com/@fluxmarket/flux-derivatives-on-startups-69fdc683cfe2) to learn what Flux is [all about](https://medium.com/@fluxmarket/flux-derivatives-on-startups-69fdc683cfe2).
 
 # Table of Contents
 - [Home](#Home)
