@@ -6,10 +6,9 @@ Welcome to the flux-demo wiki! Flux is a highly scalable open market protocol. R
 - [Getting Started](Getting-started)
 - [Missing something](Missing-something%3F)
 
-Let's get you settled. 
-***
-
 # Getting started
+
+Let's get you settled. 
 
 ## Getting the flux-demo up and running locally. 
 
